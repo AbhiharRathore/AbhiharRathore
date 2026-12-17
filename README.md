@@ -16,11 +16,11 @@ I build Flask REST APIs with React and Vue front ends. What I care about most is
 
 ## 🛠️ Tech I use
 
-**Languages:** Python · Java · JavaScript · TypeScript · SQL · Bash
-**Backend:** Flask · FastAPI · SQLAlchemy · REST APIs · JWT auth · Celery · Redis
-**Frontend:** React · Vue 3 · Pinia · Tailwind CSS · React Native
-**Databases:** PostgreSQL · SQLite
-**Tooling:** Git · GitHub Actions · pytest · Vitest · Linux
+- **Languages:** Python · Java · JavaScript · TypeScript · SQL · Bash
+- **Backend:** Flask · FastAPI · SQLAlchemy · REST APIs · JWT auth · Celery · Redis
+- **Frontend:** React · Vue 3 · Pinia · Tailwind CSS · React Native
+- **Databases:** PostgreSQL · SQLite
+- **Tooling:** Git · GitHub Actions · pytest · Vitest · Linux
 
 ## 📫 Reach me
 

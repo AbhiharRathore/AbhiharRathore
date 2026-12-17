@@ -24,6 +24,6 @@ I build Flask REST APIs with React and Vue front ends. What I care about most is
 
 ## 📫 Reach me
 
-[LinkedIn](https://www.linkedin.com/in/abhihar-singh-rathore-243a27316) · [Email](mailto:abhiharsinghrathore@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/abhihar-singh-rathore) · [Email](mailto:abhiharsinghrathore16@gmail.com)
 
 Open to backend and full-stack internships.
